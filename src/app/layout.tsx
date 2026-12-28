@@ -31,7 +31,7 @@ const mono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://homebiogas.co.ke"),
   title: {
-    default: "Home Biogas Kenya  -  Waste contains energy",
+    default: "Home Biogas Kenya | Waste contains energy",
     template: "%s · Home Biogas Kenya",
   },
   description:
@@ -41,14 +41,14 @@ export const metadata: Metadata = {
     apple: "/icon.png",
   },
   openGraph: {
-    title: "Home Biogas Kenya  -  Waste contains energy",
+    title: "Home Biogas Kenya | Waste contains energy",
     description: "Biogas and organic-waste systems for homes, farms, institutions and commercial facilities.",
     siteName: "Home Biogas Kenya",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Home Biogas Kenya  -  Waste contains energy",
+    title: "Home Biogas Kenya | Waste contains energy",
     description: "Biogas and organic-waste systems for homes, farms, institutions and commercial facilities.",
   },
 };
