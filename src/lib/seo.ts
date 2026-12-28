@@ -32,7 +32,7 @@ export function pageMetadata({
   for (const l of locales) languages[l] = `${SITE_URL}/${l}${path}`;
   languages["x-default"] = `${SITE_URL}/en${path}`;
 
-  const ogTitle = title ? `${title} · Home Biogas Kenya` : "Home Biogas Kenya  -  Waste contains energy";
+  const ogTitle = title ? `${title} · Home Biogas Kenya` : "Home Biogas Kenya | Waste contains energy";
 
   return {
     ...(title ? { title } : {}),
